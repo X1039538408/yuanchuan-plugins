@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "name": "seedance-creative-director",
+  "displayName": "Seedance 创意导演",
+  "version": "0.1.26",
+  "description": "从参考图片、简略脚本和已有提示词中共创中文 Seedance 提示词，梳理剧情因果、动作连续性与镜头表达。",
+  "author": "xiaoliangliang",
+  "icon": "icon.png",
+  "darkIcon": "icon-dark.png",
+  "category": "Studio",
+  "exampleQueries": [
+    "根据我提供的图片和简略脚本，共创中文 Seedance 视频提示词。",
+    "检查这段剧情的人物动机、道具状态和事件因果，先问我关键问题，再整合提示词。",
+    "按我的最新修改更新完整提示词，并保留其他已确认内容。"
+  ],
+  "apps": [],
+  "mcpServers": [],
+  "skills": [
+    "skills/seedance-director/SKILL.md"
+  ]
+}
